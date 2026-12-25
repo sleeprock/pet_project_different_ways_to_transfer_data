@@ -1,7 +1,7 @@
 import clickhouse_connect
 import psycopg
 
-from methods.handles.ch_handles import (
+from handles.ch_handles import (
     get_clickhouse_client,
     get_current_state_users_table,
     reset_users_table,

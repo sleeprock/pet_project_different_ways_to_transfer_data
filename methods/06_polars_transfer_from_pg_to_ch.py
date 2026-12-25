@@ -5,7 +5,7 @@ import pyarrow as pa
 from sqlalchemy import create_engine
 from sqlalchemy.engine import URL
 
-from methods.handles.ch_handles import (
+from handles.ch_handles import (
     get_clickhouse_client,
     get_current_state_users_table,
     reset_users_table,
